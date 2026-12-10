@@ -16,8 +16,8 @@
   - `[Ayar Velazquez Ximena - Rol: Base de Datos / QA Tester]`
 - **Grupo y Turno:** `[5º Semestre - Grupo E]`
 - **Profesor(a):** `[Dunia Luna Martinez]`
-- **Enlace al Repositorio en GitHub:** `[Insertar enlace al repositorio de GitHub]`
-- **Enlace al Sitio Web Publicado:** `[Insertar enlace del hosting de producción]`
+- **Enlace al Repositorio en GitHub:** `[https://github.com/DianaChavez09/prevencion_bullying.git]`
+- **Enlace al Sitio Web Publicado:** `[https://chavezdiana.infinityfreeapp.com/prevencion_bullying/php/login.php]`
 
 ---
 
@@ -101,20 +101,20 @@ prevencion_bullying/
 1. **Clonar Repositorio:**
    ```bash
    cd C:/xampp/htdocs/
-   git clone [URL-DE-TU-REPOSITORIO]
+   git clone [https://github.com/DianaChavez09/prevencion_bullying.git]
    ```
 2. **Iniciar Servidores en XAMPP Control Panel:** Iniciar Apache y MySQL.
 3. **Importar Base de Datos:**
    - Entrar a `http://localhost/phpmyadmin`.
-   - Crear base de datos local e importar `schema.sql`.
+   - Crear base de datos local e importar `database.sql`.
 4. **Verificar `db.php` Local:**
    ```php
    $host = 'localhost';
-   $dbname = 'cbtis_web';
+   $dbname = 'safe_place';
    $user = 'root';
    $password = '**********';
    ```
-5. **Prueba en Navegador:** Abrir `http://localhost/prevencion_bullying/index2.php`.
+5. **Prueba en Navegador:** Abrir `http://localhost/prevencion_bullying/php/login.php`.
 
 ---
 
@@ -123,10 +123,10 @@ prevencion_bullying/
 1. **Crear Base de Datos Remota:** En InfinityFree ⟶ MySQL Databases ⟶ Abrir phpMyAdmin ⟶ Ejecutar script SQL de la tabla.
 2. **Actualizar `db.php` para Producción:**
    ```php
-   $host     = "sqlXXX.infinityfree.com";
-   $dbname   = "epiz_XXXX_web";
-   $user     = "epiz_XXXX";
-   $password = "CLAVE_ASIGNADA";
+   $host     = "sql208.infinityfree.com";
+   $dbname   = "if0_43407588_prevencion_bullying";
+   $user     = "if0_43407588";
+   $password = "********";
    ```
 3. **Subir por FTP en FileZilla:**
    - Conectar con Servidor FTP (`ftpupload.net`), Usuario (`epiz_XXXX`), Puerto 21.
