@@ -61,7 +61,7 @@ try {
     <header class="site-header">
         <div class="header-container">
             <div class="header-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49" class="logo-cbtis">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49" class="logo-cbtis">
                 <img src="../img/logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
                 <div class="logo-texto">
                     <h1>CBTis 49 Safe Place</h1>
@@ -102,7 +102,7 @@ try {
                     </div>
                 </div>
                 <div class="hero-imagen-wrap">
-                    <img src="../img/bullying.jpg" alt="Apoyo entre estudiantes" class="imagen-bienvenida" onerror="this.onerror=null; this.src='apoyo-escolar.jpg';">
+                    <img src="../img/bullying.jpeg" alt="Apoyo entre estudiantes" class="imagen-bienvenida" onerror="this.onerror=null; this.src='apoyo-escolar.jpg';">
                     <p class="imagen-pie">Unidos por una escuela libre de violencia</p>
                 </div>
             </div>
@@ -112,21 +112,21 @@ try {
             <h2>Nuestros pilares de apoyo</h2>
             <div class="grid-3">
                 <article class="imagen-card">
-                    <img src="../img/apoyo-escolar.jpg" alt="Acompañamiento estudiantil">
+                    <img src="../img/apoyo-escolar.jpeg" alt="Acompañamiento estudiantil">
                     <div class="imagen-card-body">
                         <h3>Acompañamiento</h3>
                         <p>Fomentamos el apoyo entre compañeros para no guardar silencio.</p>
                     </div>
                 </article>
                 <article class="imagen-card">
-                    <img src="../img/prevencion-bullying.jpg" alt="Prevención escolar">
+                    <img src="../img/prevencion-bullying.jpeg" alt="Prevención escolar">
                     <div class="imagen-card-body">
                         <h3>Prevención</h3>
                         <p>Detectamos riesgos mediante reportes y encuestas confidenciales.</p>
                     </div>
                 </article>
                 <article class="imagen-card">
-                    <img src="../img/orientacion-apoyo.jpg" alt="Orientación educativa">
+                    <img src="../img/orientacion-apoyo.jpeg" alt="Orientación educativa">
                     <div class="imagen-card-body">
                         <h3>Orientación</h3>
                         <p>Canalizamos cada caso con respeto hacia el personal autorizado.</p>
@@ -200,7 +200,7 @@ try {
     <footer class="site-footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49">
                 <span>CBTis 49 Safe Place | Unidos contra el bullying</span>
             </div>
             <div class="footer-links">

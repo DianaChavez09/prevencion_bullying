@@ -17,7 +17,7 @@ if (!isset($_SESSION["usuario_id"])) {
     <header class="site-header">
         <div class="header-container">
             <div class="header-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49" class="logo-cbtis">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49" class="logo-cbtis">
                 <img src="../img/logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
                 <div class="logo-texto">
                     <h1>CBTis 49 Safe Place</h1>
@@ -56,7 +56,7 @@ if (!isset($_SESSION["usuario_id"])) {
                     </div>
                 </div>
                 <div class="hero-imagen-wrap">
-                    <img src="../img/orientacion-apoyo.jpg" alt="Orientación educativa escuchando" class="imagen-bienvenida">
+                    <img src="../img/orientacion-apoyo.jpeg" alt="Orientación educativa escuchando" class="imagen-bienvenida">
                     <p class="imagen-pie">Siempre hay alguien dispuesto a escucharte</p>
                 </div>
             </div>
@@ -84,7 +84,7 @@ if (!isset($_SESSION["usuario_id"])) {
     <footer class="site-footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <img src="logo-cbtis49.jpg" alt="Logo CBTis 49">
+                <img src="logo-cbtis49.jpeg" alt="Logo CBTis 49">
                 <span>CBTis 49 Safe Place | Tu voz importa</span>
             </div>
             <div class="footer-links">

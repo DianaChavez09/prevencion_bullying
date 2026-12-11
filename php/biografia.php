@@ -17,7 +17,7 @@ if (!isset($_SESSION["usuario_id"])) {
     <header class="site-header">
         <div class="header-container">
             <div class="header-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49" class="logo-cbtis">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49" class="logo-cbtis">
                 <img src="../img/logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
                 <div class="logo-texto">
                     <h1>CBTis 49 Safe Place</h1>

@@ -79,7 +79,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <header class="site-header">
         <div class="header-container">
             <div class="header-brand">
-                <img src="../logo-cbtis49.jpg" alt="Logo CBTis 49" class="logo-cbtis">
+                <img src="../logo-cbtis49.jpeg" alt="Logo CBTis 49" class="logo-cbtis">
                 <img src="../logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
                 <div class="logo-texto">
                     <h1>CBTis 49 Safe Place</h1>
@@ -116,7 +116,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                     <p>Selecciona <strong>Sí</strong> o <strong>No</strong> en cada pregunta.</p>
                 </div>
                 <div class="hero-imagen-wrap">
-                    <img src="../img/apoyo-escolar.jpg" alt="Estudiantes participando" class="imagen-bienvenida">
+                    <img src="../img/apoyo-escolar.jpeg" alt="Estudiantes participando" class="imagen-bienvenida">
                     <p class="imagen-pie">Tus respuestas ayudan a mejorar la convivencia</p>
                 </div>
             </div>
@@ -161,7 +161,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
     <footer class="site-footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49">
                 <span>CBTis 49 Safe Place | Tu voz importa</span>
             </div>
             <div class="footer-links">

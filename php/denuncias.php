@@ -17,7 +17,7 @@ if (!isset($_SESSION["usuario_id"])) {
     <header class="site-header">
         <div class="header-container">
             <div class="header-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49" class="logo-cbtis">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49" class="logo-cbtis">
                 <img src="../img/logo.jpeg" alt="Logo Dians y Ximena - Contra el acoso" class="logo-img" onerror="this.style.display='none'">
                 <div class="logo-texto">
                     <h1>CBTis 49 Safe Place</h1>
@@ -54,7 +54,7 @@ if (!isset($_SESSION["usuario_id"])) {
                     <p>Tu reporte será consultado únicamente por el personal autorizado para atender el caso.</p>
                 </div>
                 <div class="hero-imagen-wrap">
-                    <img src="../img/prevencion-bullying.jpg" alt="Protección contra el bullying" class="imagen-bienvenida">
+                    <img src="../img/prevencion-bullying.jpeg" alt="Protección contra el bullying" class="imagen-bienvenida">
                     <p class="imagen-pie">Espacio confidencial del CBTis 49</p>
                 </div>
             </div>
@@ -64,7 +64,7 @@ if (!isset($_SESSION["usuario_id"])) {
             <h2>¿Cómo deseas continuar?</h2>
             <div class="grid-3">
                 <article class="imagen-card">
-                    <img src="../img/apoyo-escolar.jpg" alt="Cuestionario escolar">
+                    <img src="../img/apoyo-escolar.jpeg" alt="Cuestionario escolar">
                     <div class="imagen-card-body">
                         <h3>Responder cuestionario</h3>
                         <p>Encuesta de 29 preguntas para identificar situaciones de bullying.</p>
@@ -74,7 +74,7 @@ if (!isset($_SESSION["usuario_id"])) {
                     </div>
                 </article>
                 <article class="imagen-card">
-                    <img src="../img/orientacion-apoyo.jpg" alt="Formulario de denuncia">
+                    <img src="../img/orientacion-apoyo.jpeg" alt="Formulario de denuncia">
                     <div class="imagen-card-body">
                         <h3>Enviar reporte escrito</h3>
                         <p>Describe directamente lo sucedido en el formulario principal.</p>
@@ -90,7 +90,7 @@ if (!isset($_SESSION["usuario_id"])) {
     <footer class="site-footer">
         <div class="footer-container">
             <div class="footer-brand">
-                <img src="../img/logo-cbtis49.jpg" alt="Logo CBTis 49">
+                <img src="../img/logo-cbtis49.jpeg" alt="Logo CBTis 49">
                 <span>CBTis 49 Safe Place | Unidos contra el bullying</span>
             </div>
             <div class="footer-links">

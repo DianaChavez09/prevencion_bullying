@@ -1,9 +1,9 @@
 <?php
 // Datos de conexión (por defecto para XAMPP local; cámbialos si subes a InfinityFree)
-$host = "localhost";
-$bd   = "safe_place";
-$user = "root";
-$pass = "";
+$host = "sql208.infinityfree.com";
+$bd   = "if0_43407588_prevencion_bullying";
+$user = "if0_43407588";
+$pass = "Diaeli2009";
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$bd;charset=utf8mb4", $user, $pass);
